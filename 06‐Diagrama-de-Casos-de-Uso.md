@@ -25,7 +25,7 @@ Condições | RF01 |
 Condições | RF02 |
 | ------------- | ------------- |
 | Função  | Cadastrar uma empresa no sistema.  |
-| Descrição| Inserção dos dados fornecidos pelo usuário de acordo com as especificações de cada campo do sistema|
+| Descrição| Inserção dos dados fornecidos pelo usuário de acordo com as especificações de cada campo do sistema. |
 | Entradas |Nome do estabelecimento variável: String(obrigatório); CNPJ:String(opcional); Logotipo: img(opcional); Ramo de atividade: String(obrigatório).  |
 | Origem| Tela de cadastro inicial de cadastro.|
 | Destino  | Tela inicial da aplicação contendo interface inicial da aplicação.  |
@@ -44,7 +44,7 @@ Condições | RF03 |
 | Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação o usuário pode fazer modificações em seu cadastro podendo modificar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente. Para salvar as modificações clicar no botão em caixa alta na cor azul "SALVAR", após salvar, os dados do cadastro serão atualizados e mostrado pra o usuário. Após salvar os dados, deveram ser armazenados no banco de dados na tabela "Estabelecimentos". |
+| Ação| Ao iniciar a ação o usuário pode fazer modificações em seu cadastro podendo modificar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente. Para salvar as modificações pressionar o botão "SALVAR", após salvar, os dados do cadastro serão atualizados e mostrado pra o usuário. Após salvar os dados, deveram ser armazenados no banco de dados na tabela "Estabelecimentos". |
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais |  Nenhum. |
@@ -57,9 +57,9 @@ Condições | RF04 |
 | Entradas | Nome(String),Ramo(string), tipo de serviço(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para criar o cadastro de serviço. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" abrirá um campo de <txt> com limite de (50 caracteres) para inserir um nome(String), Ramo(String)com limite de (50 caracteres), Tipo de serviço(String)com limite de (50 caracteres). Após clicar no botão "Agendar", após salvo deve mostrar uma mensagem "Serviço salvo com sucesso!". Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <dropdonw> com os serviços já criados. Sendo possível criar o serviço independente do ramo de atividade selecionado. Após salvar o serviço, os dados devem ser salvos no banco de dados, na tabela "Servicos". |
+| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" abrirá um campo de <txt> com limite de (50 caracteres) para inserir um nome(String), Ramo(String)com limite de (50 caracteres), Tipo de serviço(String)com limite de (50 caracteres). Após clicar no botão "Agendar", após salvo deve mostrar uma mensagem "Serviço salvo com sucesso!". Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <dropdown> com os serviços já criados. Sendo possível criar o serviço independente do ramo de atividade selecionado. Após salvar o serviço, os dados devem ser salvos no banco de dados, na tabela "Servicos". |
 | Pré-Condição | O usuário deve ter ao menos uma empresa cadastrada.  | 
-| Pós-Condição | Todos os dados devem ser salvos no banco de dados na tabela de "TBServicos".|
+| Pós-Condição | Todos os dados devem ser salvos no banco de dados na tabela de "Servicos".|
 | Efeitos colaterais | Nenhum. |
 
 ## Requisito RF05 - Importar serviço
@@ -91,25 +91,27 @@ Condições | RF06 |
 ## Requisito RF07 - Favoritar serviço
 Condições | RF07 |
 | ------------- | ------------- |
-| Função  |.  |
-| Descrição| .|
+| Função  | Permite que o usuário adicione os serviços nos favoritos.  |
+| Descrição| Permite que o usuário adicione os serviços nos seu favoritos.|
 | Entradas | .|
-| Origem| . |
-| Destino  |. |
-| Ação| .  | 
-| Pós-Condição | .|
+| Origem| Tela de menu iniciar. |
+| Destino  | Tela de favoritos. |
+| Ação| Ao iniciar a ação  o usuário deve selecionar o tipo de serviço, que será adicionado nos favoritos, após fazer a criação de   | 
+| Pré-Condição | O usuário deve abrir a aplicação e ter ao menos um serviço já cadastrado no sistema.  | 
+| Pós-Condição | O serviço selecionado já estará disponível na lista de favoritos.|
 | Efeitos colaterais | Nenhum.  |
 
 ## Requisito RF08 - Excluir serviço
 Condições | RF08 |
 | ------------- | ------------- |
-| Função  | .  |
-| Descrição| .|
-| Entradas | .|
-| Origem| . |
-| Destino  | . |
-| Ação| .  | 
-| Pós-Condição |.|
+| Função  | Permite que o usuário faça a exclusão de um serviço.  |
+| Descrição| Permite que o usuário faça a exclusão de um serviço cadastrado no sistema.|
+| Entradas | Nenhuma.|
+| Origem| Tela de menu inicial. |
+| Destino  | Tela de Agendamentos. |
+| Ação| Ao iniciar a ação o usuário pode selecionar qual serviço deseja excluir. Ao pressionar o botão "EXCLUIR" deve-se excluir permanentemente o serviço, do sistema não podendo ser recuperado caso não tenha feito um backup RF017. Posterior mente salvando as atualizações de exclusão no banco dados.| 
+| Pré-Condição | O usuário deve ter ao menos um serviço cadastrado no sistema. | 
+| Pós-Condição | O serviço será excluído permanentemente do sistema.|
 | Efeitos colaterais | Nenhum.  |
 
 ## Requisito RF09 - Criar agendamento
@@ -121,52 +123,52 @@ Condições | RF09 |
 | Origem| Após o menu iniciar  |
 | Destino  | Será redirecionado para a tela do menu inicial. |
 | Ação| Ao iniciar a ação, o usuário na tela de criação de agendamento, o mesmo deve preencher os campos necessários para criar Nome(string), telefone(string),Data(String),Horário(String), Serviços(String), ao clicar no botão em cor azul "Realizar agendamento" esses dados deverão ser armazenados no banco de dados na tabela (Agendamento) após o usuário criar o agendamento, será redirecionado para a aba de menu iniciar. |
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já realizado.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | Nenhum. |
 
-## Requisito RF10 - Editar agendamento
-Condições | RF10 |
+## Requisito RF010 - Editar Agendamento
+Condições | RF010 |
 | ------------- | ------------- |
-| Função  | .  |
-| Descrição| .|
-| Entradas | .|
-| Origem| . |
-| Destino  | . |
-| Ação| .|
-| Pré-Condição | | 
-| Pós-Condição | |
+| Função  | Permite que o usuário faça a edição do seu agendamento.  |
+| Descrição| Permite que o usuário faça modificações em seu agendamento.|
+| Entradas | Nome(String), Telefone(String), Data(String),Horário(String), Serviços(String).|
+| Origem| Tela de menu inicial. |
+| Destino  | Tela de Agendamentos. |
+| Ação| Ao iniciar a ação o usuário pode fazer a modificação dos dados de um agendamento especifico selecionado, ao selecionar o agendamento desejado para edição. Posteriormente podendo modificar Nome(String), Telefone(String), Data(String),Horário(String), Serviços(String). Após os dados modificados serão salvos no banco de dados na tabela "Agendamentos".|
+| Pré-Condição | O usuário deve ter ao menos um agendamento já realizado no sistema. | 
+| Pós-Condição | Os dados serão salvos no banco de dados na tabela "Agendamentos". |
 | Efeitos colaterais | Nenhum. |
 
-## Requisito RF11 - Excluir agendamento
-Condições | RF11 |
+## Requisito RF011 - Excluir Agendamento
+Condições | RF011 |
 | ------------- | ------------- |
-| Função  |   |
-| Descrição| |
-| Entradas | |
-| Origem| |
-| Destino  |  |
-| Ação | |
+| Função  | Permite que o usuário faça a exclusão de agendamentos.|
+| Descrição| Permite que o usuário faça a exclusão permanentemente de um agendamento.|
+| Entradas | Nenhuma.|
+| Origem| Tela de agendamentos.|
+| Destino| Tela de agendamentos. |
+| Ação | Ao iniciar a ação o usuário, poderá escolher qual agendamento deseja excluir de sua lista de agendamentos. Posteriormente tocando encima do agendamento desejado  .|
 | Pré-Condição |  | 
 | Pós-Condição | |
 | Efeitos colaterais | Nenhum.  |
 
-## Requisito RF12 - Alterar tema
-Condições | RF12 |
+## Requisito RF012 - Alterar tema
+Condições | RF012 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário faça a alteração do tema (claro/escuro) para ser utilizado, no sistema.  |
 | Descrição| O usuário pode fazer a alteração do tema do sistema.|
 | Entradas | Tema a ser Utilizado: importar do SO ou claro ou escuro.|
-| Origem| Tela de inicio. |
-| Destino  | Tela de inicio |
-| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema" do asyncStorage. Após na tela de menu opções será possível verificar os temas disponíveis "Dark mode","White mode" e "system default", assim que selecionar o um dos temas, deve-se alterar toda a aplicação deve se  modificar    |
+| Origem| Tela de Inicial. |
+| Destino  | Tela de Inicial. |
+| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema" do asyncStorage. Após na tela de menu opções será possível verificar os temas disponíveis "_Dark mode_" ou "_White mode_", assim que selecionar o um dos temas, deve-se alterar todo tema da aplicação deve modificar-se para o tema selecionado.   |
 | Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
 | Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
 | Efeitos colaterais | Nenhum. |
 
 
-## Requisito RF13 - Criar Atendimentos
-Condições | RF13 |
+## Requisito RF013 - Criar Atendimentos
+Condições | RF013 |
 | ------------- | ------------- |
 | Função  |   |
 | Descrição| |
@@ -176,10 +178,10 @@ Condições | RF13 |
 | Ação | |
 | Pré-Condição |  | 
 | Pós-Condição | |
-| Efeitos colaterais | -  |
+| Efeitos colaterais | Nenhum.  |
 
-## Requisito RF14 - Copiar Texto de Atendimentos  
-Condições | RF14 |
+## Requisito RF014 - Copiar Texto de Atendimentos  
+Condições | RF014 |
 | ------------- | ------------- |
 | Função  | Permite o usuário copiar textos genéricos de dados de algum atendimento.  |
 | Descrição| O usuário pode fazer copiar textos genéricos de dados de algum atendimento para colar em outros aplicativos.|
@@ -191,25 +193,25 @@ Condições | RF14 |
 | Pós-Condição | O usuário será redirecionado para tela de agendamentos .|
 | Efeitos colaterais | Nenhum. |
 
-## Requisito RF15 - Listar Clientes
-Condições | RF15 |
+## Requisito RF015 - Listar Clientes
+Condições | RF015 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário liste os clientes que tenham o agendamento dado como "Atendido".   |
-| Descrição|  Permite que o usuário liste os clientes que tenham o agendamento dado como "Atendido", filtrando por Ano e Mes ou visualizando TODOS os dados cadastrados até o momento no aplicativo, sendo esses dados mostrados em ordem alfabética. |
-| Entradas | Ano(int) Mes(int).|
-| Origem| Tela Principal. |
+| Descrição|  Permite que o usuário liste os clientes que tenham o agendamento dado como "Atendido", filtrando por Ano e Mês ou visualizando todos os dados cadastrados até o momento no aplicativo, sendo esses dados mostrados em ordem alfabética. |
+| Entradas | Ano(int), Mês(int).|
+| Origem| Tela Inicial . |
 | Destino  | Tela de Opções |
-| Ação | Ao iniciar a ação, o usuário irá escolher entre os botões Picker Ano e Picker Mês para selecionar o filtro de ano e mês que ele deseja recuperar os dados, e por fim clicar no botão "Pesquisar" que irá realizar a pesquisa de acordo com o filtro de ano e mês, retornando os dados ao usuário. |
+| Ação | Ao iniciar a ação, o usuário irá escolher entre os botões "Picker" Ano e "Picker" Mês para selecionar o filtro de ano e mês que ele deseja recuperar os dados. Ao pressionar o botão "Pesquisar"  deve-se realizar a pesquisa de acordo com o filtro de ano e mês, retornando os dados ao usuário ano e mês, caso o mês ou ano não tenha agendamentos deve-se aparecer uma mensagem simples com  a data da pesquisa "Desculpe, não há dados para essa data". Posteriormente será redirecionado pra fazer uma nova pesquisa. |
 | Pré-Condição | Ter ao menos um agendamento com o Status "Atendido" para retornar um dado positivo e ter um estabelecimento cadastrado para ser possível navegar até a página de Opções.  | 
 | Pós-Condição | O usuário vai poder visualizar todos dados pesquisados, sendo eles positivos ou não. |
 | Efeitos colaterais | Nenhum.  |
 
-## Requisito RF16 - Restaurar 
-Condições | RF16 |
+## Requisito RF016 - Restaurar 
+Condições | RF016 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário restaure o sistema para o estado padrão.  |
-| Descrição| Permite que o usuário restaure o sistema para o estado padrão, resetando todos os dados de estabelecimento, agendamentos, serviços, colaboradores, etc |
-| Entradas | onPress() |
+| Descrição| Permite que o usuário restaure o sistema para o estado padrão, resetando todos os dados de estabelecimento, agendamentos, serviços, colaboradores. |
+| Entradas | Nenhuma. |
 | Origem| Tela principal  |
 | Destino  | Tela de Opções  |
 | Ação | Ao iniciar a ação, o usuário pode pressionar o botão "Resetar", posteriormente irá mostrar uma mensagem explicando o que essa ação pode realizar, o quão perigosa ela é, pois essa ação irá EXCLUIR TODOS os dados cadastrados no sistema, de todas as tabelas do banco de dados, e se o usuário realmente deseja realizar a ação, clicando no Sim para confirmar ou no Cancelar para cancelar a ação. |
@@ -217,8 +219,8 @@ Condições | RF16 |
 | Pós-Condição | O usuário irá poder criar um novo estabelecimento, pois todos os dados terão sido apagados do sistema. |
 | Efeitos colaterais | Nenhum. |
 
-## Requisito RF17 - Fazer Backup
-Condições | RF17 |
+## Requisito RF017 - Fazer Backup
+Condições | RF017 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário faça um backup do estado atual do aplicativo no dispositivo e também possa recuperá-lo posteriormente.  |
 | Descrição| Permite que o usuário grave um backup do estado atual do aplicativo no dispositivo, sendo ele todos os dados cadastrados do estabelecimento, incluindo os agendamentos cadastrados e colaboradores e posteriormente ele pode também recuperar todos esses dados. |
@@ -231,5 +233,36 @@ Condições | RF17 |
 | Efeitos colaterais | Nenhum.  |
 
 
+## Requisito RF018 - Restaurar Backup
+Condições | RF018 |
+| ------------- | ------------- |
+| Função  | Permite que o usuário faça a restauração de um backup salvo em seus arquivos. |
+| Descrição | Permite que o usuário faça a restauração de um backup salvo em seus arquivos. Podendo selecionar backups salvos em seu dispositivo.|
+| Entradas | Nenhuma. |
+| Origem| Tela de menu iniciar. |
+| Destino| Tela de Restaurar Backup.|
+| Ação| Ao iniciar a ação o usuário deve ter um backup salvo em seus arquivos no dispositivo, caso não tenha nenhum backup não será possível fazer a restauração. Posteriormente o usuário contendo um backup salvo em seus arquivos, na tela de "Restaurar Backup", ao pressionar o botão "Restaurar Backup" deve-se aparecer um pop-up com mensagem "Essa ação irá fazer com que todos os dados cadastrados no seu aparelho neste momento, sejam substituídos pelos dados que estão no backup", abaixo um botão "REALIZAR BACKUP", deve-se aparecer um pop-up com mensagem "Backup restaurado com sucesso!". Após todos os  dados serão substituídos para os dados do novo backup.|
+| Pré-Condição | O usuário deve ter salvo em seu dispositivo ao menos um backup.| 
+| Pós-Condição | Todos os dados do backup selecionado serão substituíram os antigos dados do sistema. |
+| Efeitos colaterais | Nenhum. |
 
-# [Requisitos Não Funcionais de Usuário](#requisitos-não-funcionais-de-usuário)
+
+# [Requisitos Não Funcionais](#requisitos-não-funcionais-de-usuário)
+
+RNF01 - Portabilidade
+O sistema deve ser executado por qualquer plataforma que utiliza uma rede de dados, internet e/ou navegador com browser.
+
+RNF02 - Segurança
+As informações devem ser armazenadas de forma segura.
+
+RNF03 - Usabilidade
+A interface do usuário deve ser de fácil utilização, de modo que os usuários possam realizar as ações de apresentar funções, cadastrar empresas e editar cadastros sem dificuldades.
+
+RNF04 - Compatibilidade
+O sistema deve ser compatível com uma variedade de navegadores web e dispositivos móveis, garantindo uma experiência consistente para todos os usuários.
+
+RNF05 - Disponibilidade
+Deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de inatividade mínimo planejado para manutenção.
+
+RNF06 - Escalabilidade 
+Deve ser capaz de se adaptar ao crescimento futuro, tanto em termos de quantidade de usuários quanto de dados.
