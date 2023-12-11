@@ -1,4 +1,6 @@
-MVC
+# ARQUITETURA DO SISTEMA # 
+Refere-se à estrutura fundamental de um sistema, delineando componentes, conexões e como eles interagem para atingir objetivos específicos. Isso inclui hardware, software, rede e elementos de infraestrutura. A arquitetura define a forma como os diferentes módulos se comunicam, garantindo que o sistema funcione de maneira eficiente, escalável e segura. Ela pode ser centralizada ou distribuída, dependendo das necessidades do sistema, e é crucial para o desenvolvimento e manutenção de sistemas robustos e eficazes.
 
-O sistema será desenvolvido utilizando o padrão Model View Controller (MVC) que serão organizadas nas estruturas internas da aplicação. Ao todo são utilizadas três camadas e classe Dao, respectivamente:
+## APLICAÇÃO MOBILE 
+Aplicação projetado para uso através de sistemas Android e IOS, desenvolvidos utilizando das tecnologias REACT.
 
