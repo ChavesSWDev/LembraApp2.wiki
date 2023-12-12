@@ -24,7 +24,7 @@
 ### Diagrama de sequencia do RF12.
 ![Diagrama de Sequencia]()<br><br>
 ### Diagrama de sequencia do RF13.
-![Diagrama de Sequencia]()<br><br>
+![Diagrama de Sequencia](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DiagramaSequencia/sequenciaAgendar.png)<br><br>
 ### Diagrama de sequencia do RF14.
 ![Diagrama de Sequencia](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DiagramaSequencia/sequenciaResetar.png)<br><br>
 
@@ -35,7 +35,7 @@
 ![Diagrama de Sequencia](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DiagramaSequencia/sequenciaPesquisar.png)<br><br>
 
 ### Diagrama de sequencia do RF17.
-![Diagrama de Sequencia](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DiagramaSequencia/sequenciaBackup.png)<br><br>
+![Diagrama de Sequencia](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DiagramaSequencia/sequenciaFazerBackup.png)<br><br>
 
 ### Diagrama de sequencia do RF18.
 ![Diagrama de Sequencia](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DiagramaSequencia/sequenciaRestaurarBackup.png)<br><br>
