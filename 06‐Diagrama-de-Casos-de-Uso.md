@@ -93,10 +93,10 @@ Condições | RF07 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário adicione os serviços nos favoritos.  |
 | Descrição| Permite que o usuário adicione os serviços nos seu favoritos.|
-| Entradas | .|
+| Entradas | Nenhuma.|
 | Origem| Tela de menu iniciar. |
 | Destino  | Tela de favoritos. |
-| Ação| Ao iniciar a ação  o usuário deve selecionar o tipo de serviço, que será adicionado nos favoritos, após fazer a criação de   | 
+| Ação| Ao iniciar a ação  o usuário deve selecionar o tipo de serviço, que será adicionado aos favoritos, após o serviço ser selecionado ao clicar no botão "FAVORITO" o serviço especificado deve-se aparecer | 
 | Pré-Condição | O usuário deve abrir a aplicação e ter ao menos um serviço já cadastrado no sistema.  | 
 | Pós-Condição | O serviço selecionado já estará disponível na lista de favoritos.|
 | Efeitos colaterais | Nenhum.  |
