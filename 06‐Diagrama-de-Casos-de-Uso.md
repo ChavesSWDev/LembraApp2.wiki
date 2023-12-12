@@ -92,11 +92,11 @@ Condições | RF06 |
 Condições | RF07 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário adicione os serviços nos favoritos.  |
-| Descrição| Permite que o usuário adicione os serviços nos seu favoritos.|
+| Descrição| Permite que o usuário adicione e salve serviços nos seu favoritos podendo consulta-los a qualquer momento.|
 | Entradas | Nenhuma.|
 | Origem| Tela de menu iniciar. |
 | Destino  | Tela de favoritos. |
-| Ação| Ao iniciar a ação  o usuário deve selecionar o tipo de serviço, que será adicionado aos favoritos, após o serviço ser selecionado ao clicar no botão "FAVORITO" o serviço especificado deve-se aparecer | 
+| Ação| Ao iniciar a ação  o usuário deve selecionar o tipo de serviço, que será adicionado aos favoritos, após o serviço ser selecionado ao clicar no botão "FAVORITO" o serviço especificado deve-se aparecer um mensagem "salvo em favoritos" após os dados serão salvos na tabela "Servicos".| 
 | Pré-Condição | O usuário deve abrir a aplicação e ter ao menos um serviço já cadastrado no sistema.  | 
 | Pós-Condição | O serviço selecionado já estará disponível na lista de favoritos.|
 | Efeitos colaterais | Nenhum.  |
@@ -167,17 +167,17 @@ Condições | RF012 |
 | Efeitos colaterais | Nenhum. |
 
 
-## Requisito RF013 - Criar Atendimentos
+## Requisito RF013 - Vincular Colaborador
 Condições | RF013 |
 | ------------- | ------------- |
-| Função  |   |
-| Descrição| |
-| Entradas | |
-| Origem|  |
-| Destino  | |
-| Ação | |
-| Pré-Condição |  | 
-| Pós-Condição | |
+| Função  |  será possível vincular colaborador a um serviços. |
+| Descrição| Permite que o usuário Adicione um colaborador a algum determinado serviço. |
+| Entradas |nome(strin)|
+| Origem| Tela de menu inicial. |
+| Destino  | Tela de opções. |
+| Ação |Ao iniciar a ação o usuário, pode vincular um colaborador com um serviço já cadastrado no sistema, o usuário pode fazer a criação do colaborador Nome(string), ao pressionar o botão o usuário pode vincular um colaborador a um serviço. Ao pressionar no "TextBox" pode selecionar os colaboradores disponíveis para aquele determinado serviço. Após os dados deve-se ser salvo no banco de dados na tabela "Colaboradores" . |
+| Pré-Condição | Deve-se ter no mínimo um serviço já cadastrado na base de dados.  | 
+| Pós-Condição | O usuário poderá ver os colaboradores vinculados no seu agendamento.|
 | Efeitos colaterais | Nenhum.  |
 
 ## Requisito RF014 - Copiar Texto de Atendimentos  
