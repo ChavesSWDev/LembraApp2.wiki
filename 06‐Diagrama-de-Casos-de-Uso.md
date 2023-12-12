@@ -148,9 +148,9 @@ Condições | RF011 |
 | Entradas | Nenhuma.|
 | Origem| Tela de agendamentos.|
 | Destino| Tela de agendamentos. |
-| Ação | Ao iniciar a ação o usuário, poderá escolher qual agendamento deseja excluir de sua lista de agendamentos. Posteriormente tocando encima do agendamento desejado  .|
-| Pré-Condição |  | 
-| Pós-Condição | |
+| Ação | Ao iniciar a ação o usuário, poderá escolher qual agendamento deseja excluir de sua lista de agendamentos. Posteriormente pressionando o botão "EXCLUIR AGENDAMENTO", deve-se excluir somente os dados do agendamento após é excluído da base de dados e o usuário não poderá recupera-lo, após os dados serão atualizados no banco de dados.|
+| Pré-Condição | Será necessário que o usuário tenha um agendamento já cadastrado na base de dados. | 
+| Pós-Condição | O agendamento selecionado será excluído permanentemente do sistema.|
 | Efeitos colaterais | Nenhum.  |
 
 ## Requisito RF012 - Alterar tema
