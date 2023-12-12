@@ -1,5 +1,6 @@
-# [Diagrama de Classes do Projeto](#diagrama-de-classes-do-projeto)
-https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/diagramClass.png
+# [Diagrama de Classe do Projeto](#diagrama-de-classe-do-projeto)
+
+![Diagrama de Classe](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/diagramClass.png)<br><br>
 
 <br><br>
 
