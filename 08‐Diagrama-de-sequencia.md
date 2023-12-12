@@ -1,8 +1,8 @@
 # Diagrama de sequência
 ### Diagrama de sequencia do RF01.
-![Diagrama de Sequencia]()<br><br>
+![Diagrama de Sequencia](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DiagramaSequencia/sequenciaTutorial.png)<br><br>
 ### Diagrama de sequencia do RF02.
-![Diagrama de Sequencia]()<br><br>
+![Diagrama de Sequencia](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DiagramaSequencia/sequenciaCadastarEmpresa.png)<br><br>
 ### Diagrama de sequencia do RF03.
 ![Diagrama de Sequencia]()<br><br>
 ### Diagrama de sequencia do RF04.
