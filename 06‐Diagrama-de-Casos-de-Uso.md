@@ -2,7 +2,7 @@
 
 As funcionalidades que o usuário poderá executar no sistema serão descritas nesta seção. Na figura abaixo, será exibido um diagrama de casos de uso do sistema desenvolvido, mostrando todas as possibilidades de utilização que o usuário poderá exercer.<br><br>
 
-![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp2/blob/main/assets/Imagens/ultima.png)<br><br>
+![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/entregAgora.png)<br><br>
 
 # Requisitos Funcionais
 
@@ -180,7 +180,7 @@ Condições | RF013 |
 | Pós-Condição | O usuário poderá ver os colaboradores vinculados no seu agendamento.|
 | Efeitos colaterais | Nenhum.  |
 
-## Requisito RF014 - Copiar Texto de Atendimentos  
+## Requisito RF014 - Copiar Texto de Agendamento  
 Condições | RF014 |
 | ------------- | ------------- |
 | Função  | Permite o usuário copiar textos genéricos de dados de algum atendimento.  |
